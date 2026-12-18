@@ -1,0 +1,78 @@
+{
+  "services": [
+    {
+      "id": "svc-1",
+      "name": "API Gateway",
+      "environment": "Production",
+      "status": "Healthy",
+      "cpu": 32,
+      "memory": 58,
+      "region": "ap-south-1"
+    },
+    {
+      "id": "svc-2",
+      "name": "Authentication",
+      "environment": "Production",
+      "status": "Healthy",
+      "cpu": 24,
+      "memory": 46,
+      "region": "ap-south-1"
+    },
+    {
+      "id": "svc-3",
+      "name": "Payment Service",
+      "environment": "Production",
+      "status": "Degraded",
+      "cpu": 78,
+      "memory": 81,
+      "region": "ap-south-1"
+    },
+    {
+      "id": "svc-4",
+      "name": "User Database",
+      "environment": "Production",
+      "status": "Healthy",
+      "cpu": 41,
+      "memory": 63,
+      "region": "ap-south-1"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "dep-1",
+      "service": "API Gateway",
+      "version": "v2.8.1",
+      "environment": "Production",
+      "status": "Successful",
+      "createdAt": "2026-12-17T08:28:34.192Z"
+    },
+    {
+      "id": "dep-2",
+      "service": "Payment Service",
+      "version": "v1.14.0",
+      "environment": "Production",
+      "status": "In progress",
+      "createdAt": "2026-12-17T07:28:34.193Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "type": "warning",
+      "message": "Payment Service response time is above threshold",
+      "createdAt": "2026-12-17T09:18:34.193Z"
+    },
+    {
+      "id": "evt-2",
+      "type": "success",
+      "message": "API Gateway deployment completed successfully",
+      "createdAt": "2026-12-17T08:28:34.193Z"
+    },
+    {
+      "id": "evt-3",
+      "type": "info",
+      "message": "CloudPulse monitoring started",
+      "createdAt": "2026-12-17T07:28:34.193Z"
+    }
+  ]
+}
